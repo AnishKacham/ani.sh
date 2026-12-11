@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "auth:spotify": "node scripts/get-spotify-refresh-token.mjs"
   },
   "dependencies": {
     "@emotion/react": "^11.11.1",
@@ -16,7 +17,7 @@
     "@mdx-js/react": "^2.3.0",
     "@mui/icons-material": "^5.14.1",
     "@mui/material": "^5.14.1",
-    "@next/mdx": "^13.4.19",
+    "@next/mdx": "^14.2.35",
     "@tailwindcss/container-queries": "^0.1.1",
     "@tailwindcss/typography": "^0.5.9",
     "@types/mdx": "^2.0.7",
@@ -28,11 +29,11 @@
     "duolingo": "^1.2.4",
     "encoding": "^0.1.13",
     "eslint": "8.41.0",
-    "eslint-config-next": "^14.0.4",
+    "eslint-config-next": "^14.2.35",
     "gray-matter": "^4.0.3",
     "lodash": "^4.17.21",
-    "next": "^14.0.4",
-    "next-mdx-remote": "^4.4.1",
+    "next": "^14.2.35",
+    "next-mdx-remote": "^6.0.0",
     "next-themes": "^0.2.1",
     "postcss": "8.4.24",
     "querystring": "^0.2.1",

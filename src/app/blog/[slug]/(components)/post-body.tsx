@@ -16,14 +16,13 @@ export function PostBody({ children }: { children: string }) {
         source={children}
         options={{
           mdxOptions: {
-            remarkPlugins: [remarkGfm, remarkToc, remarkMath],
+            remarkPlugins: [remarkGfm, remarkToc, remarkMath] as any,
             rehypePlugins: [
-              //@ts-ignore
               [imageSize, { dir: "src/app/(blogPosts)" }],
               rehypeSlug,
               rehypeAutolinkHeadings,
               rehypeKatex,
-            ],
+            ] as any,
           },
         }}
         components={mdxComponents}
